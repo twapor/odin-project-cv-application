@@ -1,0 +1,67 @@
+.input-section input,
+.input-section textarea {
+  border: 2px solid transparent;
+  background-color: rgb(207, 207, 207);
+  padding: 10px;
+  border-radius: 12px;
+  transition: border 0.25s, box-shadow 0.25s;
+}
+
+.input-section textarea {
+  max-width: 100%;
+  min-height: 42px;
+  height: 65px;
+}
+
+.input-section input:focus,
+.input-s textarea:focus {
+  border-color: rgb(59, 131, 246);
+  outline: none;
+  box-shadow: 0px 3px 15px rgba(59, 131, 246, 0.2);
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.education-dates {
+  display: flex;
+  gap: 8px;
+}
+
+label > * {
+  font-family: sans-serif;
+}
+
+input::placeholder {
+  color: rgb(88, 88, 88);
+}
+
+.optional-text,
+.recommended-text {
+  margin-left: 8px;
+  color: rgb(25, 25, 25);
+  font-size: 10.5px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .input-section input,
+  .input-section textarea {
+    background-color: rgb(88, 88, 88);
+  }
+
+  input::placeholder {
+    color: rgb(161, 161, 161);
+  }
+
+  .optional-text,
+  .recommended-text {
+    margin-left: 8px;
+    color: rgb(149, 149, 149);
+    font-size: 10.5px;
+  }
+}

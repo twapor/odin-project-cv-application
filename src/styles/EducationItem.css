@@ -1,0 +1,18 @@
+.education-item {
+  display: flex;
+  gap: 50px;
+  align-items: baseline;
+  margin-top: 20px;
+}
+
+.education-date-and-location p {
+  margin: 0;
+}
+
+.resume-school-name {
+  font-weight: bold;
+}
+
+.resume-school-name-degree p {
+  margin: 0;
+}

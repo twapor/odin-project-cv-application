@@ -1,0 +1,26 @@
+.experience-item {
+  display: flex;
+  gap: 50px;
+  align-items: baseline;
+  margin-top: 20px;
+}
+
+.experience-date-and-location p {
+  margin: 0;
+}
+
+.experience-date-and-location .date {
+  white-space: nowrap;
+}
+
+.experience-date-and-location p {
+  white-space: nowrap;
+}
+
+.resume-company-name {
+  font-weight: bold;
+}
+
+.company-name-title-description p {
+  margin: 0;
+}

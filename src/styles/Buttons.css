@@ -1,0 +1,41 @@
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.main-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.save {
+  background-color: rgb(49, 49, 49);
+  color: white;
+  display: flex;
+  gap: 5px;
+}
+
+.cancel {
+  background-color: rgb(159, 159, 159);
+  color: white;
+  display: flex;
+  gap: 5px;
+}
+
+.delete {
+  background-color: #f32525;
+  color: white;
+  display: flex;
+  gap: 5px;
+}
+
+@media (prefers-color-scheme: dark) {
+  .save {
+    background-color: rgb(13, 13, 13);
+  }
+
+  .cancel {
+    background-color: rgb(88, 88, 88);
+  }
+}

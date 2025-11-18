@@ -1,0 +1,32 @@
+.resume-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.delete-item {
+  color: white;
+  background-color: #f32525;
+}
+
+.resume-item h3 {
+  text-align: left;
+}
+
+.editor-btn {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex: 1;
+  min-width: 0;
+  font-weight: bold;
+  gap: 0.5rem;
+  background-color: transparent;
+}
+
+.fa-pen-to-square {
+  font-size: 1.2em;
+}

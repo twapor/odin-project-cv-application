@@ -1,0 +1,16 @@
+.personal-details {
+  padding: 14px 20px;
+  background-color: rgb(236, 236, 236);
+  border-radius: 12px;
+  height: fit-content;
+  flex-direction: column;
+  display: flex;
+  gap: 3px;
+  flex-grow: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+  .personal-details {
+    background-color: #3b3b3b;
+  }
+}

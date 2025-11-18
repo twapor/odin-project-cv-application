@@ -1,0 +1,7 @@
+.form-control {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-height: 60px;
+  width: 30vw;
+}
